@@ -1,0 +1,48 @@
+name: Tjedni broj ŠIT-a (Petak)
+
+on:
+  schedule:
+    # Svaki petak u 06:00 UTC
+    - cron: '0 6 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  weekly_issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repozitorija
+        uses: actions/checkout@v4
+
+      - name: Postavljanje Pythona
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generiranje prijedloga i primjena u granu
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 scripts/redakcija.py propose --output draft.json
+          python3 scripts/redakcija.py apply --draft draft.json
+
+      - name: Kreiranje Pull Requesta za pregled
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "Novi broj ŠIT-a (tjedni nacrt)"
+          title: "🗞️ Prijedlog za novi broj ŠIT-a (Petak)"
+          body: |
+            ## 📰 Prijedlog za novo tjedno izdanje
+
+            AI urednik je prikupio aktualne vijesti i pripremio novi broj lista ŠIT.
+            
+            Pregledajte promjene u tabu **Files changed**.
+            - Za objavu: jednostavno kliknite **Merge pull request**.
+            - Za ispravke: uredite datoteke u ovoj grani ili zatražite doradu.
+          branch: "issue/weekly-draft"
+          base: "main"
+          delete-branch: true

@@ -91,6 +91,42 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateTick
 
 // ČLANCI: vijesti označene s data-story otvaraju se u prozoru, umjesto na novoj stranici.
 const storyData = {
+  robotaksi: {
+    kicker: "DRUŠTVO / PETA RAZINA NEPOKRETNOSTI",
+    title: "Rimčev robotaksi dosegnuo petu razinu autonomije: <em>samostalno zaključio da ne želi na cestu</em>, 80 milijuna eura već asimilirano",
+    body: [
+      "Ministarstvo regionalnog razvoja i fondova EU objavilo je da je projekt domaćeg robotaksija uspješno savladao najtežu fazu svake tehnološke tranzicije: preuzimanje predujma. Iako je plan predviđao flotu potpuno autonomnih vozila koja bez ljudske intervencije krstare Zagrebom, vozilo je na terenu pokazalo vrhunsku umjetnu inteligenciju: čim je vidjelo stanje zagrebačkih cesta i prometnu infrastrukturu, samostalno je odbilo krenuti. Preostalih 80 milijuna eura i dalje se u poslovnim knjigama vodi kao uloženo u razvoj softvera koji objašnjava zašto ništa ne radi.",
+      "Zagrebački gradonačelnik izrazio je olakšanje što nevidljiva flota nije dodatno zakrčila Vukovarsku, dok iz Vlade smiruju strasti porukom da povrat novca u Bruxelles uopće nije poraz, nego samo povratak na tvorničke postavke. Ministre, govno.si na to kaže: kad domaći vizionar napravi auto bez volana, vozača i motora, u Europi se to zove propast projekta, a u Hrvatskoj patentirani model za privlačenje bespovratnih sredstava.",
+    ],
+    meta: ["piše: redakcija", "2 min"],
+  },
+  dujici: {
+    kicker: "POLITIKA / BROJ JEDAN U SVEMU",
+    title: "Sutkinja pitala zašto nitko ne smije zaustaviti Dujiće: načelnik policije objasnio da <em>zakon vrijedi za sve, osim za one koji su prvi</em>",
+    body: [
+      "Na suđenju u Karlovcu otkriven je temeljni princip hrvatskog pravnog poretka: zakoni su pisani za pješake, a rang-lista za elitu. Svjedočenje prometne policajke da su je nadređeni upozorili kako “od toga nema ništa jer su oni cijeli život broj jedan u svemu” izazvalo je nevjericu samo među onima koji su u Hrvatsku doselili ovog utorka. Šibensko tužiteljstvo, u kojem igrom slučaja radi sestra optužene, ranije je utvrdilo da psovanje vatrogasaca i zalijetanje autom u policiju zapravo predstavlja legitimno izražavanje obiteljskog ponosa.",
+      "Iz Hrvatskih šuma poručuju da je šuma velika i da u njoj svatko ima svoje mjesto, a posebno oni koji u njoj već posjeduju povoljno otkupljene kvadrate. Ministre, govno.si na to kaže: u zemlji u kojoj je obitelj Dujić broj jedan u svemu, pravo i pravda ponosno drže čvrsto posljednje mjesto.",
+    ],
+    meta: ["piše: redakcija", "2 min"],
+  },
+  maksimir: {
+    kicker: "SPORT / GRAĐEVINSKA VIZIJA",
+    title: "Dinamo i Lokomotiva moraju igrati u isto vrijeme na Maksimiru: dogovoreno da <em>igraju poprijeko na dva gola</em>",
+    body: [
+      "Zbog pretrpanog kalendara i činjenice da metropola raspolaže točno jednim stadionom koji se još nije sam od sebe srušio, ligaški povjerenik predložio je spajanje termina. Dinamo će napadati prema sjeveru, Lokomotiva prema jugu, dok će se u sredini terena postaviti semafor koji broji preživjele. Projekt novog Maksimira za to vrijeme uredno napreduje u fazi izrade novih 3D rendera, koji su iz godine u godinu sve oštriji dok beton u stvarnosti sve brže otpada.",
+      "Gradske vlasti umirile su navijače tvrdnjom da je Maksimir zapravo zaštićeno kulturno dobro koje se planski prepušta prirodi, kako bi mahovina s vremenom povezala pukotine na tribinama. Ministre, govno.si na to kaže: jedina stvar koja na Maksimiru stoji čvršće od betona jest obećanje da bageri kreću na proljeće.",
+    ],
+    meta: ["piše: redakcija", "2 min"],
+  },
+  geodezija: {
+    kicker: "KULTURA / 3D KULTURNA BAŠTINA",
+    title: "Ministarstvo kulture naručilo 3D skeniranje propasti: koštalo par milijuna eura, <em>ali je rezolucija vrhunska</em>",
+    body: [
+      "Nakon što je Europsko tužiteljstvo zatražilo objašnjenje kako je geodetsko snimanje fasada dosegnulo cijenu izgradnje novih naselja, iz ministarstva je stigao stručni elaborat: kad se baština snima europskim novcem, svaki piksel ima povijesnu težinu. Uhićeni profesori i posrednici u međuvremenu su priznali da su novac trošili na automobile i jahte, no povjesničari umjetnosti tvrde da je to samo moderna reinterpretacija baroknog mecenatstva.",
+      "Ministrica je na konferenciji odlučno odbacila nadležnost bilo kojeg tužiteljstva koje koristi latinično pismo i europske standarde, naglasivši da se domaća kultura ne može mjeriti novcem koji je nestao. Ministre, govno.si na to kaže: kad u Hrvatskoj ministarstvo skenira spomenik u tri dimenzije, četvrta dimenzija je ona u kojoj novac nestaje bez traga.",
+    ],
+    meta: ["piše: redakcija", "2 min"],
+  },
   nobel: {
     kicker: "KULTURA / NAJVIŠE PRIZNANJE: SAKRIJ SE",
     title: "Nobel za književnost — jedina nagrada čiji dobitnici bježe: Sartre je odbio, Beckett je dobio savjet da se sakrije",
